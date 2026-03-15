@@ -15,7 +15,7 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  background: #8a6666;
+  background: #2d2d2d;
   color: white;
   padding: 20px;
 }
@@ -35,6 +35,63 @@
   padding: 20px;
   background-color: black;
   
+}
+
+.photo-display{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.attributes{
+  margin: 10px;
+}
+.history-item {
+  margin-bottom: 20px;
+  border-bottom: 1px solid #444;
+  padding-bottom: 10px;
+}
+.history-item img {
+  border-radius: 8px;
+  display: block;
+  margin: 0 auto;
+}
+.main-nasa-image{
+  width: auto;
+  height: 400px;
+  margin: 20px;
+}
+/* Gold buttons on the main card */
+.attr-button {
+  background-color: #b08d23; /* That specific brownish-gold */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 2px 2px 0px #7a6119; /* Bottom shadow for that "3D" look */
+}
+
+/* Red buttons in the Ban List */
+.banned-item {
+  background-color: #c26d6d; /* Muted red from screenshot */
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin: 8px 0;
+  width: 100%; /* Spans the sidebar width */
+  box-shadow: 2px 2px 0px #8b4e4e;
+}
+
+.app-layout {
+  display: flex;
+  justify-content: space-between;
+  background-color: #1a1a1a; /* Dark background */
+  min-height: 100vh;
+  color: white;
 }
 
 
