@@ -2,12 +2,22 @@
   display: grid;
   grid-template-columns: 280px 1fr 280px;
   min-height: 100vh;
-  width: 100%
+  width: 100%;
+
+  background-image: url('./assets/Nasa.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+h1, h2, h3 {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
 }
 
 .seen-already, .ban-list {
   padding: 20px;
-  background: grey;
+  background: rgba(30, 30, 30, 0.85); 
 }
 
 .main-content {
@@ -15,7 +25,8 @@
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  background: #2d2d2d;
+  background: rgba(45, 45, 45, 0.7); 
+  backdrop-filter: blur(10px);
   color: white;
   padding: 20px;
 }
@@ -61,39 +72,26 @@
   height: 400px;
   margin: 20px;
 }
-/* Gold buttons on the main card */
+
 .attr-button {
-  background-color: #b08d23; /* That specific brownish-gold */
-  color: white;
+  background-color: #b08d23; 
   border: none;
   padding: 10px 15px;
   border-radius: 8px;
   margin: 5px;
   font-weight: bold;
   cursor: pointer;
-  box-shadow: 2px 2px 0px #7a6119; /* Bottom shadow for that "3D" look */
+  box-shadow: 2px 2px 0px #7a6119; 
 }
 
-/* Red buttons in the Ban List */
+
 .banned-item {
-  background-color: #c26d6d; /* Muted red from screenshot */
+  background-color: #c26d6d; 
   color: white;
   border: none;
   padding: 12px 20px;
   border-radius: 10px;
   margin: 8px 0;
-  width: 100%; /* Spans the sidebar width */
+  width: 100%; 
   box-shadow: 2px 2px 0px #8b4e4e;
 }
-
-.app-layout {
-  display: flex;
-  justify-content: space-between;
-  background-color: #1a1a1a; /* Dark background */
-  min-height: 100vh;
-  color: white;
-}
-
-
-  
- 

@@ -1,4 +1,4 @@
-const Photo = ({data}) =>{
+const Photo = ( {data, onAttributeClick} ) =>{
     return (
     <div className="photo-display">
       <h2>{data.title}</h2>
