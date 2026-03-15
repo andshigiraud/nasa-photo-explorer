@@ -13,6 +13,9 @@ function App() {
       setBanList((prev) => [...prev, attribute]);
     }
   };
+  const removeFromBanList = (attributeToRemove) => {
+  setBanList((prevList) => prevList.filter(item => item !== attributeToRemove));
+};
 
   const fetchNasaData = async () => {
     const response = await fetch(`https://api.nasa.gov/planetary/apod?api_key=${ACCESS_KEY}&count=1`);
@@ -74,7 +77,17 @@ function App() {
       <aside className='ban-list'>
           <h1>Ban List</h1>
           <h2>Select an attribute in your listing to ban it</h2>
-          {banList.map((item, i) => <button key={i} className="banned-item">{item}</button>)}
+          <div className="banned-buttons-container">
+            {banList.map((item, i) => (
+              <button 
+                key={i} 
+                className="banned-item" 
+                onClick={() => removeFromBanList(item)} // Add this line!
+              >
+                {item}
+              </button>
+          ))}
+    </div> 
       </aside>
       
     </div>
